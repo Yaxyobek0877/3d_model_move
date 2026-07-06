@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (agar keyin qo'shilsa)
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Loglar / vaqtinchalik
+*.log
+tmp/
+scratch/
+
+# Foydalanuvchi avatarlari (katta binary fayllarni commit qilmaymiz)
+*.vrm
+
+# Claude Code lokal sozlamalari
+.claude/settings.local.json

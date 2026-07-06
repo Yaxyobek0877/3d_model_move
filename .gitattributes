@@ -1,0 +1,12 @@
+# Matn fayllari uchun LF (barcha OS'da bir xil)
+* text=auto eol=lf
+
+# Windows skriptlari CRLF bo'lishi kerak
+*.bat text eol=crlf
+
+# Binary fayllar
+*.vrm binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
